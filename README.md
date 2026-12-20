@@ -7,7 +7,7 @@ Vex PROS utility that provides the ability to edit autonomous routines from the 
 
 # Quick Start
 
-0. Download `autonvars.hpp` and include it in your project's `include` folder
+0. Download `autonvars.hpp` and move it into your project's `include` folder
 
 1. Include file in main.h (include above any other includes to prevent variable undefined errors)
 ```cpp
